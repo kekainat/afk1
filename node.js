@@ -1,7 +1,7 @@
 const net = require("net");
 
-const HOST = "your-server-ip";
-const PORT = 25565;
+const HOST = "144.31.46.5";
+const PORT = 12275;
 
 setInterval(() => {
   const socket = new net.Socket();
